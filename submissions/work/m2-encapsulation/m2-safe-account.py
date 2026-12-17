@@ -1,0 +1,38 @@
+class SafeAccount:
+    def __init__(self, owner):
+        self.owner = owner
+        self._balance = 0
+        self._history = []
+
+    @property
+    def balance(self):
+        return self._balance
+
+    def deposit(self, amount):
+        if amount <= 0:
+            raise ValueError("amount must be positive")
+
+        self._balance += amount
+        self._history.append(("deposit", amount))
+
+    def withdraw(self, amount):
+        if amount <= 0:
+            raise ValueError("amount must be positive")
+
+        if amount > self._balance:
+            raise ValueError("insufficient balance")
+
+        self._balance -= amount
+        self._history.append(("withdraw", amount))
+
+    @property
+    def history(self):
+        return tuple(self._history)
+
+
+acc = SafeAccount("Asha")
+acc.deposit(100)
+acc.withdraw(30)
+
+print(acc.balance)
+print(acc.history)
