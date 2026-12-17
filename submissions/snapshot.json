@@ -3,16 +3,16 @@
   "content_id": "oop-python",
   "content_version": "1.0.0",
   "course_commit": "b16f5f599dca6e979ff3e2cce0c94661d670561f",
-  "generated_at": "2026-12-17T07:54:14Z",
+  "generated_at": "2026-12-17T07:55:34Z",
   "installation_id": "025ce3da-1407-460f-bbe1-2b22a4ab8fd0",
   "integrity_flags": [],
-  "log_head_hash": "7c6608722df6765de051f994417f004306a7ae00821d52e49316bb73cff98b6c",
-  "log_head_seq": 3,
-  "previous_commit": "7a43eef3e780528931743159c9cd14e81469576f",
-  "previous_snapshot_hash": "c5d4dc6224c99cb94259ee153783e683f2a77a9246ad5bbf4ec20e5b1614664d",
+  "log_head_hash": "59d86eed4aa96528d89f6bb66798ce3f42a62209381154256d95a44168529451",
+  "log_head_seq": 4,
+  "previous_commit": "fe4ccfce1fd915d53c719ae43128c81cb4f409d5",
+  "previous_snapshot_hash": "e50aaca9592559b5c2a2d115e24afd0e795c933608e24b5a19b4985e63581837",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "b7b2a196-6d35-4ce3-a874-1c4aff2e055e",
+  "snapshot_id": "6f0d7fe8-0825-4add-a3b1-896d5c302916",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -50,9 +50,12 @@
           },
           {
             "activity_id": "m1-fill-init",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 3,
+              "score": 3
+            },
+            "passed": true
           },
           {
             "activity_id": "m1-fix-self",
@@ -124,7 +127,7 @@
             "passed": true
           }
         ],
-        "activities_passed": 3,
+        "activities_passed": 4,
         "activities_total": 15,
         "best_assessment": null,
         "module_id": "m1-classes-objects"
@@ -626,7 +629,7 @@
         "module_id": "m6-advanced"
       }
     ],
-    "xp_total": 18
+    "xp_total": 24
   },
   "work_files": []
 }
